@@ -4,7 +4,11 @@
 
 ECE1388H · Lab 2
 
-A row decoder converts a four-bit address into one active word line. This project checks all 16 addresses with a Boolean model. It also shows how to compare propagation delay and power between two designs.
+A row decoder converts a four-bit address into one active word line. Two smaller decoders select a group and a position. Their intersection determines which memory row to enable.
+
+![Gate path for binary address 1011 and a matrix showing group 2, position 3 and word line 11](docs/row-selection.svg)
+
+The diagram traces one path through the decoder. The table on the right maps all 16 input combinations to word lines. Its rows and columns represent logical selections.
 
 ## Run the check
 
@@ -18,16 +22,19 @@ The [program](compare_results.py) checks that the output mask equals `1 << addre
 
 ## How selection works
 
-Split the address into two pairs of bits. Each pair selects one of four signals. A word line goes high only when both its group and its position are selected.
+Each two-input NAND gate and its inverter form an AND function. Follow address `1011` through the [gate diagram](docs/row-selection.svg).
 
-```text
-Address 1011
-    10  →  group 2       ┐
-                          AND  →  Word[11]  →  0x0800
-    11  →  position 3    ┘
-```
+| Step | Selected signals | Result |
+| --- | --- | --- |
+| Group | `A[3] AND NOT A[2]` | Upper bits `10` select group 2 |
+| Position | `A[1] AND A[0]` | Lower bits `11` select position 3 |
+| Word line | `group[2] AND position[3]` | Row 4 × 2 + 3 = 11, mask `0x0800` |
 
-For group 2 and position 3, the row index is 4 × 2 + 3 = 11. The low four bits of the address cover all combinations of group and position.
+## Why use two stages?
+
+Each pair of address bits generates four terms. The eight terms feed 16 final gates. Each term drives four final gates, so the decoder shares the same partial result across four rows.
+
+With both input polarities available, each path crosses four gates in sequence, `NAND → inverter → NAND → inverter`. The group and position paths operate in parallel. The Python model checks the resulting Boolean function.
 
 ## Compare delay and power
 

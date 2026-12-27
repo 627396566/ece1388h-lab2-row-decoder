@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="460" viewBox="0 0 1120 460" role="img" aria-labelledby="title desc">
+  <title id="title">Address 1011 selects word line 11</title>
+  <desc id="desc">Two NAND and inverter pairs decode the high and low address bits. One final NAND and inverter pair combines group 2 and position 3. The 4 by 4 table shows every word line.</desc>
+  <rect width="1120" height="460" rx="18" fill="#f6f9fc"/>
+  <g font-family="Arial, Helvetica, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="15" y="15" width="646" height="430" rx="13" fill="#ffffff" stroke="#bed0dd" stroke-width="1.5"/>
+    <rect x="677" y="15" width="428" height="430" rx="13" fill="#ffffff" stroke="#bed0dd" stroke-width="1.5"/>
+    <rect x="37" y="34" width="36" height="31" rx="7" fill="#007565" stroke="none" stroke-width="1.5"/>
+    <text x="55" y="57" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">01</text>
+    <text x="85" y="58" font-size="23" fill="#132f45" font-weight="700" text-anchor="start">Gate path for address 1011</text>
+    <rect x="699" y="34" width="36" height="31" rx="7" fill="#205bb2" stroke="none" stroke-width="1.5"/>
+    <text x="717" y="57" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">02</text>
+    <text x="747" y="58" font-size="23" fill="#132f45" font-weight="700" text-anchor="start">Word selection</text>
+    <path d="M37 82H639 M699 82H1083" stroke="#bed0dd" stroke-width="1.5" fill="none"/>
+    <text x="93" y="154" font-size="20" fill="#132f45" font-weight="700" text-anchor="end">A[3]</text>
+    <path d="M110 147H162" stroke="#007565" stroke-width="3" fill="none"/>
+    <circle cx="110" cy="147" r="5" fill="#ffffff" stroke="#007565" stroke-width="3"/>
+    <text x="93" y="180" font-size="20" fill="#132f45" font-weight="700" text-anchor="end">¬A[2]</text>
+    <path d="M110 173H162" stroke="#007565" stroke-width="3" fill="none"/>
+    <circle cx="110" cy="173" r="5" fill="#ffffff" stroke="#007565" stroke-width="3"/>
+    <path d="M162 134h30a26 26 0 0 1 0 52h-30Z" stroke="#007565" stroke-width="3" fill="#e0f6ee"/>
+    <circle cx="224" cy="160" r="5.5" fill="#ffffff" stroke="#007565" stroke-width="3"/>
+    <path d="M230 160H257" stroke="#007565" stroke-width="3" fill="none"/>
+    <path d="M257 136l46 24 -46 24Z" stroke="#007565" stroke-width="3" fill="#e0f6ee"/>
+    <circle cx="309" cy="160" r="5.5" fill="#ffffff" stroke="#007565" stroke-width="3"/>
+    <path d="M315 160H390V235H425" stroke="#007565" stroke-width="3" fill="none"/>
+    <text x="313" y="138" font-size="19" fill="#007565" font-weight="700" text-anchor="middle">Group 2</text>
+    <text x="93" y="331" font-size="20" fill="#132f45" font-weight="700" text-anchor="end">A[1]</text>
+    <path d="M110 324H162" stroke="#205bb2" stroke-width="3" fill="none"/>
+    <circle cx="110" cy="324" r="5" fill="#ffffff" stroke="#205bb2" stroke-width="3"/>
+    <text x="93" y="357" font-size="20" fill="#132f45" font-weight="700" text-anchor="end">A[0]</text>
+    <path d="M110 350H162" stroke="#205bb2" stroke-width="3" fill="none"/>
+    <circle cx="110" cy="350" r="5" fill="#ffffff" stroke="#205bb2" stroke-width="3"/>
+    <path d="M162 311h30a26 26 0 0 1 0 52h-30Z" stroke="#205bb2" stroke-width="3" fill="#eaf2ff"/>
+    <circle cx="224" cy="337" r="5.5" fill="#ffffff" stroke="#205bb2" stroke-width="3"/>
+    <path d="M230 337H257" stroke="#205bb2" stroke-width="3" fill="none"/>
+    <path d="M257 313l46 24 -46 24Z" stroke="#205bb2" stroke-width="3" fill="#eaf2ff"/>
+    <circle cx="309" cy="337" r="5.5" fill="#ffffff" stroke="#205bb2" stroke-width="3"/>
+    <path d="M315 337H390V261H425" stroke="#205bb2" stroke-width="3" fill="none"/>
+    <text x="313" y="315" font-size="19" fill="#205bb2" font-weight="700" text-anchor="middle">Position 3</text>
+    <path d="M425 222h30a26 26 0 0 1 0 52h-30Z" stroke="#132f45" stroke-width="3" fill="#f6f9fc"/>
+    <circle cx="487" cy="248" r="5.5" fill="#ffffff" stroke="#132f45" stroke-width="3"/>
+    <path d="M493 248H517" stroke="#132f45" stroke-width="3" fill="none"/>
+    <path d="M517 224l46 24 -46 24Z" stroke="#132f45" stroke-width="3" fill="#f6f9fc"/>
+    <circle cx="569" cy="248" r="5.5" fill="#ffffff" stroke="#132f45" stroke-width="3"/>
+    <path d="M575 248H624" stroke="#ae4c10" stroke-width="3" fill="none"/>
+    <circle cx="624" cy="248" r="5" fill="#ffffff" stroke="#ae4c10" stroke-width="3"/>
+    <text x="575" y="202" font-size="22" fill="#ae4c10" font-weight="700" text-anchor="middle">Word[11]</text>
+    <text x="241" y="247" font-size="20" fill="#466479" font-weight="700" text-anchor="middle">Predecode</text>
+    <text x="499" y="310" font-size="20" fill="#466479" font-weight="700" text-anchor="middle">Final decode</text>
+    <rect x="59" y="394" width="559" height="32" rx="7" fill="#f6f9fc" stroke="none" stroke-width="1.5"/>
+    <text x="338" y="417" font-size="20" fill="#132f45" font-weight="700" text-anchor="middle">2 × 4 + 3 = 11</text>
+    <text x="919" y="117" font-size="20" fill="#205bb2" font-weight="700" text-anchor="middle">Position  ·  A[1:0]</text>
+    <text x="740" y="154" font-size="17" fill="#007565" font-weight="700" text-anchor="middle">A[3:2]</text>
+    <text x="808" y="154" font-size="19" fill="#205bb2" font-weight="700" text-anchor="middle">00</text>
+    <text x="740" y="198" font-size="19" fill="#007565" font-weight="700" text-anchor="middle">00</text>
+    <rect x="775" y="168" width="66" height="46" rx="7" fill="#f6f9fc" stroke="none" stroke-width="1.5"/>
+    <text x="808" y="199" font-size="22" fill="#466479" font-weight="400" text-anchor="middle">0</text>
+    <rect x="849" y="168" width="66" height="46" rx="7" fill="#f6f9fc" stroke="none" stroke-width="1.5"/>
+    <text x="882" y="199" font-size="22" fill="#466479" font-weight="400" text-anchor="middle">1</text>
+    <rect x="923" y="168" width="66" height="46" rx="7" fill="#f6f9fc" stroke="none" stroke-width="1.5"/>
+    <text x="956" y="199" font-size="22" fill="#466479" font-weight="400" text-anchor="middle">2</text>
+    <rect x="997" y="168" width="66" height="46" rx="7" fill="#eaf2ff" stroke="none" stroke-width="1.5"/>
+    <text x="1030" y="199" font-size="22" fill="#205bb2" font-weight="700" text-anchor="middle">3</text>
+    <text x="882" y="154" font-size="19" fill="#205bb2" font-weight="700" text-anchor="middle">01</text>
+    <text x="740" y="251" font-size="19" fill="#007565" font-weight="700" text-anchor="middle">01</text>
+    <rect x="775" y="221" width="66" height="46" rx="7" fill="#f6f9fc" stroke="none" stroke-width="1.5"/>
+    <text x="808" y="252" font-size="22" fill="#466479" font-weight="400" text-anchor="middle">4</text>
+    <rect x="849" y="221" width="66" height="46" rx="7" fill="#f6f9fc" stroke="none" stroke-width="1.5"/>
+    <text x="882" y="252" font-size="22" fill="#466479" font-weight="400" text-anchor="middle">5</text>
+    <rect x="923" y="221" width="66" height="46" rx="7" fill="#f6f9fc" stroke="none" stroke-width="1.5"/>
+    <text x="956" y="252" font-size="22" fill="#466479" font-weight="400" text-anchor="middle">6</text>
+    <rect x="997" y="221" width="66" height="46" rx="7" fill="#eaf2ff" stroke="none" stroke-width="1.5"/>
+    <text x="1030" y="252" font-size="22" fill="#205bb2" font-weight="700" text-anchor="middle">7</text>
+    <rect x="710" y="277" width="60" height="40" rx="7" fill="#007565" stroke="none" stroke-width="1.5"/>
+    <text x="956" y="154" font-size="19" fill="#205bb2" font-weight="700" text-anchor="middle">10</text>
+    <text x="740" y="304" font-size="19" fill="#ffffff" font-weight="700" text-anchor="middle">10</text>
+    <rect x="775" y="274" width="66" height="46" rx="7" fill="#e0f6ee" stroke="none" stroke-width="1.5"/>
+    <text x="808" y="305" font-size="22" fill="#007565" font-weight="700" text-anchor="middle">8</text>
+    <rect x="849" y="274" width="66" height="46" rx="7" fill="#e0f6ee" stroke="none" stroke-width="1.5"/>
+    <text x="882" y="305" font-size="22" fill="#007565" font-weight="700" text-anchor="middle">9</text>
+    <rect x="923" y="274" width="66" height="46" rx="7" fill="#e0f6ee" stroke="none" stroke-width="1.5"/>
+    <text x="956" y="305" font-size="22" fill="#007565" font-weight="700" text-anchor="middle">10</text>
+    <rect x="997" y="274" width="66" height="46" rx="7" fill="#ae4c10" stroke="none" stroke-width="1.5"/>
+    <text x="1030" y="305" font-size="22" fill="#ffffff" font-weight="700" text-anchor="middle">11</text>
+    <rect x="998" y="130" width="64" height="33" rx="7" fill="#205bb2" stroke="none" stroke-width="1.5"/>
+    <text x="1030" y="154" font-size="19" fill="#ffffff" font-weight="700" text-anchor="middle">11</text>
+    <text x="740" y="357" font-size="19" fill="#007565" font-weight="700" text-anchor="middle">11</text>
+    <rect x="775" y="327" width="66" height="46" rx="7" fill="#f6f9fc" stroke="none" stroke-width="1.5"/>
+    <text x="808" y="358" font-size="22" fill="#466479" font-weight="400" text-anchor="middle">12</text>
+    <rect x="849" y="327" width="66" height="46" rx="7" fill="#f6f9fc" stroke="none" stroke-width="1.5"/>
+    <text x="882" y="358" font-size="22" fill="#466479" font-weight="400" text-anchor="middle">13</text>
+    <rect x="923" y="327" width="66" height="46" rx="7" fill="#f6f9fc" stroke="none" stroke-width="1.5"/>
+    <text x="956" y="358" font-size="22" fill="#466479" font-weight="400" text-anchor="middle">14</text>
+    <rect x="997" y="327" width="66" height="46" rx="7" fill="#eaf2ff" stroke="none" stroke-width="1.5"/>
+    <text x="1030" y="358" font-size="22" fill="#205bb2" font-weight="700" text-anchor="middle">15</text>
+    <text x="892" y="416" font-size="20" fill="#ae4c10" font-weight="700" text-anchor="middle">Output mask   0x0800</text>
+  </g>
+</svg>
