@@ -1,0 +1,9 @@
+case,word,edge,input_ps,output_ps
+A,0,rise,1000,1040
+A,0,fall,2000,2060
+A,15,rise,1000,1040
+A,15,fall,2000,2060
+B,0,rise,1000,1050
+B,0,fall,2000,2070
+B,15,rise,1000,1060
+B,15,fall,2000,2080
